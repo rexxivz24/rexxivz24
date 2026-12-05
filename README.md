@@ -323,3 +323,13 @@ A limited-drop clothing club concept built around exclusivity, minimal design an
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:111827&height=3&section=footer" width="100%" />
 </div>
 
+
+---
+
+<div align="center">
+
+### 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=rexxivz24&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" />
+
+</div>
