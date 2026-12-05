@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Shiven 👋
 
-<!--
-**rexxivz24/rexxivz24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and aspiring Software Developer from India.
 
-Here are some ideas to get you started:
+I enjoy building practical web applications, experimenting with UI/UX, and learning how software works behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- HTML & CSS
+- JavaScript
+- React.js
+- Git & GitHub
+
+### Featured Projects
+- Classify — AI-powered student learning platform
+- Restaurant Management System — Restaurant ordering and table management
+- YouTube Clone — Responsive frontend recreation
+
+### Goals
+- Build real-world software projects
+- Improve my problem-solving and development skills
+- Contribute to open-source projects
