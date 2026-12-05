@@ -173,31 +173,93 @@ Website: https://delleyio.pages.dev
 
 
 
-## `$ featured_projects`
-
-### 01. Classify — AI Learning Platform
-
-An AI-powered learning platform concept designed to help students understand their study material through AI-generated explanations.
-
-**Planned technologies:** React · JavaScript · Supabase · AI APIs
-
-### 02. Aurel — Restaurant Management System
-
-A restaurant management application featuring digital menus, table reservations, table-based ordering and kitchen operations.
-
-**Technologies:** React · JavaScript · Supabase
-
-### 03. YouTube Clone
-
-A frontend recreation of YouTube, built to explore responsive layouts, web interfaces and frontend development.
-
-**Technologies:** HTML · CSS · JavaScript
-
-### 04. Personal Portfolio
-
-My personal space on the web to showcase projects, experiments, creative work and development progress.
 
 ---
+
+## 🚀 Featured Projects
+
+A selection of my development projects, experiments and digital ventures.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Classify
+**AI-Powered Learning Platform**
+
+An educational platform concept designed to help students understand their notes through AI-generated explanations.
+
+**Stack:** React · JavaScript · Supabase
+
+[View Project](https://github.com/rexxivz24)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ Aurel
+**Restaurant Management System**
+
+A restaurant application featuring table reservations, digital menus, customer ordering and kitchen operations.
+
+**Stack:** React · JavaScript · Supabase
+
+[View Project](https://github.com/rexxivz24)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ▶️ YouTube Clone
+**Frontend Development**
+
+A YouTube-inspired frontend recreation built to explore web layouts, responsive design and interactive interfaces.
+
+**Stack:** HTML · CSS · JavaScript
+
+[View Project](https://github.com/rexxivz24)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 Personal Portfolio
+**Personal Website**
+
+A digital portfolio showcasing my development projects, creative work and online presence.
+
+**Stack:** HTML · CSS · JavaScript
+
+[View Portfolio](https://github.com/rexxivz24)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎬 Delley IO
+**Digital Media & Content Operations**
+
+A clipping and social media management venture focused on creator partnerships and digital content distribution.
+
+[Visit Website](https://delleyio.pages.dev)
+
+</td>
+<td width="50%" valign="top">
+
+### 👕 KBLOR
+**Digital Brand Experiment**
+
+A limited-drop clothing club concept built around exclusivity, minimal design and a private community.
+
+[Visit Website](https://2c7c8550.kblor.pages.dev/)
+
+</td>
+</tr>
+</table>
+
+
 
 ## `$ digital_creator`
 
