@@ -259,72 +259,67 @@ A limited-drop clothing club concept built around exclusivity, minimal design an
 </tr>
 </table>
 
-
-
-## `$ digital_creator`
-
-Beyond coding, I've spent years working in the social media and content creation space.
-
-My experience includes:
-
-- Short-form clipping for creators and online personalities
-- Instagram theme page management
-- Content strategy and distribution
-- Growing and managing large social media audiences
-- Working with international creators and clients
-- Digital marketing and social media operations
-
-**Some of the work I've been involved with:**
-
-- Rollbit Casino
-- RuPaul's Drag Race clipping
-- Fear Factor clipping
-- Fitness and lifestyle creators
-
 ---
 
-## `$ github_stats`
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rexxivz24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=818CF8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rexxivz24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=818CF8&include_all_commits=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rexxivz24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rexxivz24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rexxivz24&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=818CF8" />
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rexxivz24&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=818CF8&currStreakLabel=A78BFA" />
 
 </div>
 
----
-
-## `$ currently_learning`
-
-- JavaScript and advanced frontend concepts
-- React.js and component-based development
-- Data Structures and Algorithms
-- Full-stack application development
-- Software engineering fundamentals
-
----
-
-## `$ beyond_the_screen`
-
-When I'm not coding or working on digital projects, I enjoy:
-
-- 📚 Reading fiction and comics
-- 🎨 Exploring design and visual aesthetics
-- 🎮 Gaming
-- 🎧 Discovering music
-- 💡 Exploring new business and technology ideas
-
----
+### 🏆 Achievements & Activity
 
 <div align="center">
 
-### BUILD SOMETHING. LEARN SOMETHING. REPEAT.
-
-<img src="https://komarev.com/ghpvc/?username=rexxivz24&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" />
-
-**Thanks for stopping by!**
+<img src="https://github-profile-trophy.vercel.app/?username=rexxivz24&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
 
 </div>
+
+### 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rexxivz24&bg_color=0D1117&color=A78BFA&line=818CF8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/rexxivz24">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/iblamerexig/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/_not.shiven/">
+    <img src="https://img.shields.io/badge/Personal_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://delleyio.pages.dev">
+    <img src="https://img.shields.io/badge/Delley_IO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://2c7c8550.kblor.pages.dev/">
+    <img src="https://img.shields.io/badge/KBLOR-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Open to collaborations, creative projects, and interesting opportunities.</i>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:111827&height=3&section=footer" width="100%" />
+</div>
+
