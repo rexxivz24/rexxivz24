@@ -1,7 +1,11 @@
 <!-- PROFILE HEADER -->
 
 <div align="center">
+  <img src="Shiven%20Patel_%20Build,%20Create,%20Experiment.png" width="100%" alt="Shiven Patel - Developer and Digital Creator" />
+</div>
 
+<br/>
+<div align="center">
 # SHIVEN PATEL
 
 ### Computer Science Student · Developer · Digital Creator
