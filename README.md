@@ -203,7 +203,7 @@ A restaurant application featuring table reservations, digital menus, customer o
 
 **Stack:** React · JavaScript · Supabase
 
-[View Project](https://github.com/rexxivz24)
+[View Project](https://github.com/rexxivz24/Restaurant-Dashboard-Management)
 
 </td>
 </tr>
@@ -218,7 +218,7 @@ A YouTube-inspired frontend recreation built to explore web layouts, responsive 
 
 **Stack:** HTML · CSS · JavaScript
 
-[View Project](https://github.com/rexxivz24)
+[View Project](https://github.com/rexxivz24/youtube-clone)
 
 </td>
 <td width="50%" valign="top">
@@ -230,7 +230,7 @@ A digital portfolio showcasing my development projects, creative work and online
 
 **Stack:** HTML · CSS · JavaScript
 
-[View Portfolio](https://github.com/rexxivz24)
+[View Portfolio](https://github.com/rexxivz24/shiven-patel-portfolio)
 
 </td>
 </tr>
