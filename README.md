@@ -42,52 +42,136 @@
 
 </div>
 
----
-
-## `$ whoami`
-
-I'm Shiven, a Computer Science student from India interested in software development, digital media, and building things on the internet.
-
-I enjoy working across both the technical and creative sides of the digital world — from developing websites and applications to managing social media pages and creating content that reaches large audiences.
-
-- 🎓 BSc Computer Science student
-- 💻 Interested in Frontend & Full-Stack Development
-- 🎬 Digital creator and short-form content clipper
-- 📱 Experience with Instagram growth and social media management
-- 🌐 Interested in online communities and digital businesses
-- 🚀 Always experimenting with new ideas and technologies
 
 ---
 
-## `$ tech_stack`
+## 👨‍💻 About Me
 
-### Development
+Hey! I'm **Shiven Patel**, a Computer Science student, aspiring developer, and digital creator from India.
+
+I enjoy combining technology with creativity — whether that's building web applications, experimenting with UI/UX, or growing digital communities.
+
+### 🎓 Education
+- BSc Computer Science — Sardar Patel University
+- Currently pursuing Computer Science Honours
+- Interested in Software Engineering and Full-Stack Development
+
+### 💻 Development
+- Building responsive websites and web applications
+- Learning JavaScript and React
+- Exploring backend development and databases
+- Interested in UI/UX and practical software solutions
+
+### 🎬 Digital Creator
+- 5 years of experience working with faceless Instagram pages
+- Experience managing and growing large social media accounts
+- Short-form content clipping and repurposing
+- Worked on projects involving international creators and brands
+- Social media strategy, audience growth and content distribution
+
+### 🚀 What I'm Working Towards
+- Building **Classify**, an AI-powered learning platform
+- Developing full-stack applications
+- Improving my problem-solving and DSA skills
+- Exploring opportunities in software development
+
+### 💡 My Philosophy
+
+> Learn continuously. Build consistently. Create something meaningful.
+
+
+
+---
+
+## 🛠️ My Tech Stack & Skills
+
+### 💻 Programming & Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode,figma,supabase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,git,github,vscode,figma,supabase&theme=dark" />
 </p>
 
-### Digital Media & Platforms
+### 🎨 Content Creation & Digital Media
 
 <p align="left">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  <img src="https://img.shields.io/badge/Video_Editing-333333?style=for-the-badge&logo=adobe-premiere-pro&logoColor=9999FF" />
+  <img src="https://img.shields.io/badge/Content_Clipping-7C3AED?style=for-the-badge&logo=filmora&logoColor=white" />
+  <img src="https://img.shields.io/badge/Graphic_Design-FF6B6B?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Content_Strategy-2563EB?style=for-the-badge&logo=buffer&logoColor=white" />
 </p>
 
-### Creative & Business Skills
+### 🌐 Platforms & Communities
 
-- Content clipping and repurposing
-- Short-form video content
-- Instagram page management
-- Social media strategy
-- Audience growth and engagement
-- Digital content distribution
-- Online community operations
-- Website design and development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=instagram,discord,youtube,tiktok&theme=dark" />
+</p>
+
+### 📈 Digital Marketing & Business
+
+- Instagram Page Management
+- Social Media Growth
+- Short-form Content Strategy
+- Audience Engagement
+- Creator Partnerships
+- Digital Content Distribution
+- Community Management
+
+### 📚 Currently Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,python&theme=dark" />
+</p>
+
 
 ---
+
+## 🎬 Digital Creator & Social Media Experience
+
+I also work in the digital media industry, combining content strategy, audience growth and creative execution.
+
+### 📱 Instagram & Social Media
+
+- 5+ years of experience working with Instagram theme pages.
+- Managed and developed pages with audiences ranging from 10K to 150K+ followers.
+- Experience with organic audience growth and engagement.
+- Content planning, publishing and distribution.
+- Understanding of short-form content trends and platform algorithms.
+
+### 🎥 Content Clipping & Creator Partnerships
+
+- Short-form video clipping and content repurposing.
+- Working with international creators and online personalities.
+- Managing content distribution across social platforms.
+- Experience with creator-focused campaigns and digital communities.
+
+### 🤝 Selected Client & Project Experience
+
+- Rollbit Casino
+- RuPaul's Drag Race clipping
+- Fear Factor clipping
+- International fitness and lifestyle creators
+
+### 🏢 Digital Entrepreneurship
+
+**Delley IO — Clipping & Social Media Management**
+
+A digital media initiative focused on content clipping, social media growth and creator partnerships.
+
+Website: https://delleyio.pages.dev
+
+### 🔗 Social Platforms
+
+<p align="left">
+  <a href="https://www.instagram.com/iblamerexig/">
+    <img src="https://img.shields.io/badge/Instagram-@iblamerexig-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/_not.shiven/">
+    <img src="https://img.shields.io/badge/Instagram-@_not.shiven-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+
+
 
 ## `$ featured_projects`
 
