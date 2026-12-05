@@ -6,7 +6,23 @@
 
 <br/>
 <div align="center">
-# SHIVEN PATEL
+
+  
+<div align="center">
+
+<!-- ANIMATED INTRODUCTION -->
+
+# Hey, I'm Shiven Patel 👋
+
+
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Frontend+Developer;Digital+Creator+%26+Content+Clipper;Instagram+Growth+%26+Social+Media;Building+Digital+Experiences" alt="Animated introduction" />
+
+<p>
+  <em>Building. Creating. Experimenting.</em>
+</p>
+
+</div>
 
 ### Computer Science Student · Developer · Digital Creator
 
@@ -19,7 +35,7 @@
   <a href="https://www.instagram.com/iblamerexig/">
     <img src="https://img.shields.io/badge/Instagram-@iblamerexig-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://www.youtube.com/">
+  <a href="https://www.youtube.com/@shivenpatel24">
     <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
 </p>
